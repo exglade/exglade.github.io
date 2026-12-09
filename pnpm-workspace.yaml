@@ -3,3 +3,7 @@ allowBuilds:
   msw: false
   sharp: true
 minimumReleaseAge: 2880
+
+overrides:
+  # Remove once @tailwindcss/typography updates its pin to a version that fixes GHSA-rj75-hqrm-r3gf.
+  "@tailwindcss/typography>postcss-selector-parser@6.0.10": "6.1.5"
