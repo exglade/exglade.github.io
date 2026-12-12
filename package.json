@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -15,17 +15,17 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^7.1.10",
     "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/geist-mono": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.88.0",
+    "lucide-react": "^1.89.0",
     "ogl": "^1.0.11",
-    "radix-ui": "^1.8.3",
+    "radix-ui": "^1.8.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.3",
@@ -36,7 +36,9 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@tailwindcss/typography": "^0.5.20",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "shadcn": "^4.24.1",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
